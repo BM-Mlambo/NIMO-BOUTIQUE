@@ -15,7 +15,7 @@ export default function Home(){
         className="w-full object-cover object-top"
       />
       </div>
-      <button><a href="/login" className="mt-6 bg-pink-600 hover:bg-pink-700 text-white font-bold px-10 py-3 rounded-full text-lg shadow-lg  transition-all duration-300">Shop Now</a> </button>
+      <button><a href="/login" className="mt-6 bg-pink-600 hover:bg-pink-700 text-white font-bold px-10 py-3 rounded-full text-lg shadow-lg hover:scale-105  transition-all duration-300">Shop Now</a> </button>
     </div>
   )
 }
