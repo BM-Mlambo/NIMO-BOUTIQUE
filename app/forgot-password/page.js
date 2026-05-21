@@ -21,12 +21,12 @@ export default function ForgotPassword(){
         setLoading(false)
         console.log(data)
         setEmail("")
-        router.push("/reset-password")
+        router.push(`/reset-password?email=${email}`)
     }
     return(
         <div className="flex justify-center items-center min-h-screen">
             <div className="w-full max-w-xl p-10 border rounded-lg shadow-sm">
-                <h1 className="text-3xl font-bold text-green-700 text-center">Forgot Password</h1>
+                <h1 className="text-3xl font-bold text-pink-700 text-center">Forgot Password</h1>
                 <p className="text-center text-grey-600 mt-2">Enter your email address</p>
                 <form onSubmit={handleSubmit} className="mt-6 flex flex-col gap-4">
                     <input
@@ -36,7 +36,7 @@ export default function ForgotPassword(){
                     onChange={(e)=>setEmail(e.target.value)}
                     className="border p-3 rounded-md placeholder-grey-500"
                     />
-                    <button className="bg-green-600 text-white py-3 rounded-md">
+                    <button className="bg-pink-600 text-white py-3 rounded-md">
                         {loading ? "checking...":"continue"}
                     </button>
 

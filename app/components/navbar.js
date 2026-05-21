@@ -16,6 +16,10 @@ export default function Navbar(){
 const getinitials=(email)=>{
     return email ? email.charAt(0).toUpperCase() : "?"
 }
+const handleLogout=()=>{
+        localStorage.removeItem("user")
+        window.location.href="/"
+    }
     return(
         <nav className="flex justify-between items-center px-8 py-4 bg-pink-50 border-b border-purple-200">
             <h1 className="text-pink-700 text-4xl font-bold">Nimo Boutique</h1>
@@ -31,9 +35,10 @@ const getinitials=(email)=>{
                     user? (
                         <Fragment>
                             <p className="text-grey-700 font-medium">Welcome, {user.name}</p>
-                            <div className="w-10 h-10 rounded-full bg-green-600 text-white flex item-center justify-center font-bold">
+                            <div className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-bold">
                                 {getinitials(user.email)}
                             </div>
+                            <button onClick={handleLogout} className="bg-red-500 text-white rounded-lg hover:bg-red-600 hover:scale-105 transition duration-200 cursor-pointer shadow-md">Log Out</button>
                         </Fragment>
                     ):(
                         <Fragment>

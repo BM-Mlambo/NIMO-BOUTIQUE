@@ -20,3 +20,16 @@ model User{
   email String @unique
   password String
 }
+model Shop{
+  id Int @id @default(autoincrement())
+  title       String
+  price       Float
+  brand       String
+  category    String
+  gender      String
+  stock       Int
+  image       String
+  description String
+  featured    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+}
