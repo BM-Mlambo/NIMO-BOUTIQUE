@@ -46,6 +46,8 @@ export default function ShopPage(){
                                 <span>{product.brand}</span>
                                 <span>{product.cartegory}</span>
                                 <span>{product.gender}</span>
+                                <span>{product.stock}</span>
+                                <span>{product.description}</span>
 
                             </div>
                             <a 
