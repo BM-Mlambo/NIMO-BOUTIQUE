@@ -14,16 +14,6 @@ model User {
   password String
 }
 
-model Car {
-  id           Int    @id @default(autoincrement())
-  name         String
-  price        Float
-  year         Int
-  mileage      String
-  transmission String
-  image        String
-}
-
 model ContactMessage {
   id        String   @id
   name      String
@@ -33,4 +23,18 @@ model ContactMessage {
   message   String
   createdAt DateTime @default(now())
   read      Boolean  @default(false)
+}
+
+model Shop {
+  id          Int      @id @default(autoincrement())
+  title       String
+  price       Float
+  brand       String
+  category    String
+  gender      String
+  stock       Int
+  image       String
+  description String?
+  featured    Boolean  @default(false)
+  createdAt   DateTime @default(now())
 }
